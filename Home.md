@@ -4,6 +4,8 @@ This is a chrome extension implementing the masterpassword algorithm invented by
 
 **Please note that this plugin is not affiliated with Maarten or tmthrgd**
 
+The site settings will sync between your chrome installations if you have chrome sync enabled. (also in incognito)
+
 # Installation
 Chrome prefers extensions to be installed from the chrome web store. While this extension is not available there (pending) It has to be installed manually
 * Download the crx file from the releases page and save it somewhere convenient
