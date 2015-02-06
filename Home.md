@@ -14,6 +14,8 @@ Chrome prefers extensions to be installed from the chrome web store. While this 
 # Incognito mode
 Exensions are by default prevented from running in incognito mode. You can allow the masterpassword exension in by visiting the [chrome://extensions/](chrome://extensions/) exension settings and check the box.
 
+![](https://github.com/ttyridal/masterpassword-chrome/blob/master/wiki_resources/enable_incognito.jpg)
+
 Please note that the extension stores the user name and any site settings you do, also in incognito mode
 
 # Changing the site name
