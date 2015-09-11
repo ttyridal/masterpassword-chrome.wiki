@@ -7,9 +7,7 @@ This is a chrome extension implementing the masterpassword algorithm invented by
 The site settings will sync between your chrome installations if you have chrome sync enabled. (also in incognito)
 
 # Installation
-Chrome prefers extensions to be installed from the chrome web store. While this extension is not available there (pending) It has to be installed manually
-* Download the crx file from the releases page and save it somewhere convenient
-* Open the chrome exensions setting [chrome://extensions/](chrome://extensions/) and drag the file over it
+Find it on the [chrome store](https://chrome.google.com/webstore/detail/masterpassword-for-chrome/hifbblnjfcimjnlhibannjoclibgedmd?hl=en-US&gl=US) and click "add to chrome"
 
 # Incognito mode
 Exensions are by default prevented from running in incognito mode. You can allow the masterpassword exension in by visiting the [chrome://extensions/](chrome://extensions/) exension settings and check the box.
